@@ -11,4 +11,5 @@ Pending engineering items:
 5. De-listing items that are checked and valid when copying. (4)
 
 NEW Use deep-link that install / opens App (8)  
-NEW Use random photos for the template (1)
+NEW Use random photos for the template (1)  
+NEW Remove the "system element" on the text selection page
