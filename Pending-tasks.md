@@ -11,8 +11,8 @@ Pending engineering items:
 4.Do not check sensitive data rule* (8)  
 5.De-listing items that are checked and valid when copying. (4)  
 
-NEW Add a button to call catch_noti_intro_page 
+NEW Add a button to call catch_noti_intro_page   
 NEW Use deep-link that install / opens App (8)  
 NEW Use random photos for the template (1)  
-New Add back to misinfo detail page
+NEW Add back to misinfo detail page  
 NEW UI Replace the check button by "share" button
