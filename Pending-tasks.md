@@ -10,5 +10,5 @@ Pending engineering items:
 4. Do not check sensitive data rule* (8)
 5. De-listing items that are checked and valid when copying. (4)
 
-NEW Use deep-link that install / opens App (8)
+NEW Use deep-link that install / opens App (8)  
 NEW Use random photos for the template (1)
