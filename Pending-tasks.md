@@ -3,8 +3,8 @@ Pending engineering items:
 Monday
 ---
 ~1.Detail page (8)~  
-1a."I want to share anyway" implementation in detail page (4)  
-1b.Input text field (4)  
+~1a."I want to share anyway" implementation in detail page (4)  
+1b.Input text field (4)~  
 1c. App logo 打勾 & App name (1)  
 1d.Telemetry list (4)  
 1d.Send copied text to telemetry (1)  
