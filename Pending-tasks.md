@@ -1,18 +1,21 @@
-
-
 Pending engineering items:
 
--- Monday
+Monday
+---
 ~1.Detail page (8)~  
-1.Telemetry list (4)  
-1.Send copied text to telemetry (1)  
-1.Input text field (4)  
-1."I want to share anyway" implementation in detail page (4)  
-1.Only check when copying >10 chars (1)  
-1.App resources change* (2)  
-1.Hamburger and settings (5)  
--- at ver 2
+1a."I want to share anyway" implementation in detail page (4)  
+1b.Input text field (4)  
+1c. App logo 打勾 & App name (1)  
+1d.Telemetry list (4)  
+1d.Send copied text to telemetry (1)  
+1e.Only check when copying >10 chars (1)  
+1f.Hamburger and settings (5)  
+At ver 2
+---
+2.App resources change* (2)  
 2.Use random photos for the template (1)  
+2.Show reference too  (?)
+2.Notification 點擊以後 skip 紅色 overlay (1)
 --
 3-1.New Onboarding (2)  
 ~3.Save the shared image to Gallery (3)~  
@@ -24,6 +27,7 @@ Pending engineering items:
 NEW UI Replace the 1st "back" icon by "X" icon (1)  
 NEW Use deep-link that install / opens App (8)~  
 NEW Add back to misinfo detail page  
+不實意見 -> 其他
 
 ~NEW Remove the "system element" on the text selection page~  
 ~NEW Add a button to call catch_noti_intro_page~  
