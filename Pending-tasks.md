@@ -4,7 +4,7 @@ Pending engineering items:
 ~1.Detail page (8)~  
 ~1a."I want to share anyway" implementation in detail page~ (4)  
 ~1b.Input text field (4)~  
-1c. App logo 打勾 & App name (1)  
+~1c. App logo 打勾 & App name (1)~  
 1d.Telemetry list (4)  
 1d.Send copied text to telemetry (1)  
 ~1e.Only check when copying >10 chars~ (1)  
@@ -34,3 +34,4 @@ NEW Add back to misinfo detail page
 Auto copy to input field (3)
 Don't show check result overlay after search (1)
 Revert list in main page
+打勾改成分享
