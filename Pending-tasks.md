@@ -9,6 +9,12 @@ Pending engineering items:
 1d.Send copied text to telemetry (1)  
 ~1e.Only check when copying >10 chars~ (1)  
 1f.Hamburger and settings (5)  
+Show device id in setting page (2)  
+(UX enhancement, time bounded)  
+Don't show check result overlay after search (1)  
+打勾改成分享(1)  
+Detail page change button style(1)
+finetune UI of overlay(1)  
 # At ver 2
 2.App resources change* (2)  
 2.Use random photos for the template (1)  
@@ -31,7 +37,7 @@ NEW Add back to misinfo detail page
 ~NEW Add a button to call catch_noti_intro_page~  
 
 # Triage
-Auto copy to input field (3)
-Don't show check result overlay after search (1)
-Revert list in main page
-打勾改成分享
+Auto copy to input field (3)  
+Revert list in main page(1)  
+Check if we can show reference in detail page(4)  
+
