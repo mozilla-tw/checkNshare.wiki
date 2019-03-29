@@ -41,3 +41,7 @@ Auto copy to input field (3)
 Revert list in main page(1)  
 Check if we can show reference in detail page(4)  
 
+NEW added by Tina
+Remove the Notification onboarding from app launching
+
+
