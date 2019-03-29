@@ -43,5 +43,6 @@ Check if we can show reference in detail page(4)
 
 NEW added by Tina
 Remove the Notification onboarding from app launching
+Bug: See no results after tapping notification
 
 
