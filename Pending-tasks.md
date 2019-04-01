@@ -6,20 +6,20 @@ Pending engineering items:
 ~1b.Input text field (4)~  
 ~1c. App logo 打勾 & App name (1)~  
 ~1d.Telemetry list (4)~  
-1d.Send copied text to telemetry (1)  
+~1d.Send copied text to telemetry (1)~  
 ~1e.Only check when copying >10 chars~ (1)  
 ~1f.Hamburger and settings (5)~  
-Show device id in setting page (2)  
-(UX enhancement, time bounded)  
+~Show device id in setting page (2)~  
+~(UX enhancement, time bounded)~  
 ~Don't show check result overlay after search (1)~  
-打勾改成分享(1)  
-Detail page change button style(1)
+~打勾改成分享(1)~  
+~Detail page change button style(1)~  
 ~finetune UI of overlay(1)~  
 # At ver 2
 ~2.App resources change* (2)~  
 2-1.Use random photos for the template (1)  
-2-2.Notification 點擊以後 skip 紅色 overlay (1)
-2-3.Show reference too  (?)
+~2-2.Notification 點擊以後 skip 紅色 overlay (1)~  
+2-3.Show reference too (?)  
 # P3
 3-1.New Onboarding (2)  
 ~3.Save the shared image to Gallery (3)~  
